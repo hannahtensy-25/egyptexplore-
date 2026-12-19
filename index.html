@@ -4,11 +4,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>NEFERT | Ancient Egypt Explorer</title>
 
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-
 <link rel="stylesheet" href="style.css">
 
 <script type="importmap">
@@ -24,716 +22,600 @@
 <body>
 
 <header class="topbar">
+  <a class="brand" href="#" data-page="home">
+    <span class="brand-mark">𓂀</span>
+    <span>NEFERT<small>ANCIENT EGYPT EXPLORER</small></span>
+  </a>
 
-<a class="brand" href="#" data-page="home">
-<span class="brand-mark">𓂀</span>
-<span>NEFERT<small>ANCIENT EGYPT EXPLORER</small></span>
-</a>
+  <button class="menu-btn" id="menuBtn">☰</button>
 
-<button class="menu-btn" id="menuBtn">☰</button>
+  <nav id="mainNav">
+    <button data-page="home">Home</button>
+    <button data-page="destinations">Destinations</button>
+    <button data-page="map">Google Map</button>
+    <button data-page="museum">3D Museum</button>
+    <button data-page="currency">Currency</button>
+    <button data-page="weather">Weather & Time</button>
+    <button data-page="translator">Ancient Translator</button>
+  </nav>
 
-<nav id="mainNav">
-<button data-page="home">Home</button>
-<button data-page="destinations">Destinations</button>
-<button data-page="map">Google Map</button>
-<button data-page="museum">3D Museum</button>
-<button data-page="artifacts">Artifacts</button>
-<button data-page="currency">Currency</button>
-<button data-page="weather">Weather & Time</button>
-<button data-page="translator">Ancient Translator</button>
-</nav>
-
-<select id="languageSelect" aria-label="Website language">
-<option value="en">English</option>
-<option value="ta">தமிழ்</option>
-<option value="hi">हिन्दी</option>
-<option value="ar">العربية</option>
-<option value="fr">Français</option>
-<option value="es">Español</option>
-</select>
-
+  <select id="languageSelect" aria-label="Website language">
+    <option value="en">English</option>
+    <option value="ta">தமிழ்</option>
+    <option value="hi">हिन्दी</option>
+    <option value="ar">العربية</option>
+    <option value="fr">Français</option>
+    <option value="es">Español</option>
+  </select>
 </header>
 
 <main>
 
 <!-- HOME -->
-
 <section class="page active" id="home">
 
-<div class="hero">
+  <div class="hero">
+    <div class="hero-content">
+      <p class="eyebrow">✦ DISCOVER THE ANCIENT CIVILIZATION ✦</p>
 
-<div class="hero-content">
+      <h1>THE LAND OF<br><em>ETERNITY</em></h1>
 
-<p class="eyebrow">✦ DISCOVER THE ANCIENT CIVILIZATION ✦</p>
+      <p>
+        Travel through 5,000 years of Egyptian history.
+        Discover pyramids, royal tombs, temples and immersive
+        3D experiences.
+      </p>
 
-<h1>THE LAND OF<br><em>ETERNITY</em></h1>
+      <button class="gold-btn" data-page="destinations">
+        EXPLORE EGYPT ↗
+      </button>
 
-<p>
-Travel through 5,000 years of Egyptian history.
-Discover pyramids, royal tombs, temples,
-ancient artifacts and immersive 3D experiences.
-</p>
+      <button class="outline-btn" data-page="museum">
+        ENTER 3D MUSEUM
+      </button>
+    </div>
 
-<button class="gold-btn" data-page="destinations">
-EXPLORE EGYPT ↗
-</button>
+    <div class="hero-bottom">
+      <span>5,000+ YEARS OF HISTORY</span>
+      <span>THE LAND OF THE PHARAOHS</span>
+    </div>
+  </div>
 
-<button class="outline-btn" data-page="museum">
-ENTER 3D MUSEUM
-</button>
+  <div class="home-intro">
+    <p class="eyebrow">WELCOME TO NEFERT</p>
 
-</div>
+    <h2>History comes alive in <em>every journey.</em></h2>
 
-<div class="hero-bottom">
-<span>5,000+ YEARS OF HISTORY</span>
-<span>THE LAND OF THE PHARAOHS</span>
-</div>
+    <p>
+      Explore famous Egyptian destinations and plan your journey
+      with interactive maps, weather, currency and language tools.
+    </p>
 
-</div>
+    <div class="home-cards">
 
-<div class="home-intro">
+      <article class="home-card">
+        <span>𓉐</span>
+        <h3>Destinations</h3>
+        <p>Discover Egypt's historical places.</p>
+        <button data-page="destinations">Explore →</button>
+      </article>
 
-<p class="eyebrow">WELCOME TO NEFERT</p>
+      <article class="home-card">
+        <span>𓊹</span>
+        <h3>3D Experience</h3>
+        <p>Explore interactive ancient monuments.</p>
+        <button data-page="museum">Explore →</button>
+      </article>
 
-<h2>History comes alive in <em>every journey.</em></h2>
+      <article class="home-card">
+        <span>𓂀</span>
+        <h3>Ancient Language</h3>
+        <p>Discover Egyptian vocabulary and hieroglyphs.</p>
+        <button data-page="translator">Explore →</button>
+      </article>
 
-<p>
-Explore famous Egyptian destinations, discover ancient
-treasures and plan your journey with interactive maps,
-weather, currency and language tools.
-</p>
-
-<div class="home-cards">
-
-<article class="home-card">
-<span>𓉐</span>
-<h3>Destinations</h3>
-<p>Discover Egypt's historical places.</p>
-<button data-page="destinations">Explore →</button>
-</article>
-
-<article class="home-card">
-<span>𓊹</span>
-<h3>3D Experience</h3>
-<p>Explore interactive ancient monuments.</p>
-<button data-page="museum">Explore →</button>
-</article>
-
-<article class="home-card">
-<span>𓂀</span>
-<h3>Ancient Language</h3>
-<p>Discover Egyptian vocabulary and hieroglyphs.</p>
-<button data-page="translator">Explore →</button>
-</article>
-
-</div>
-</div>
+    </div>
+  </div>
 </section>
-
 
 <!-- DESTINATIONS -->
-
 <section class="page" id="destinations">
 
-<div class="page-heading">
-<p class="eyebrow">01 / EXPLORE EGYPT</p>
-<h1>Ancient <em>Destinations</em></h1>
-<p>Choose a destination to discover its history and location.</p>
-</div>
+  <div class="page-heading">
+    <p class="eyebrow">01 / EXPLORE EGYPT</p>
+    <h1>Ancient <em>Destinations</em></h1>
+    <p>Choose a destination to discover its history and location.</p>
+  </div>
 
-<div class="search-area">
-<input type="search" id="destinationSearch"
-placeholder="Search Egyptian destinations...">
-</div>
+  <div class="search-area">
+    <input
+      type="search"
+      id="destinationSearch"
+      placeholder="Search Egyptian destinations..."
+    >
+  </div>
 
-<div class="destination-grid" id="destinationGrid"></div>
+  <div class="destination-grid" id="destinationGrid"></div>
 
 </section>
-
 
 <!-- GOOGLE MAP -->
-
 <section class="page" id="map">
 
-<div class="page-heading">
-<p class="eyebrow">02 / EXPLORE LOCATIONS</p>
-<h1>Discover Egypt on <em>Google Maps</em></h1>
-<p>Explore Egyptian historical places through an interactive map.</p>
-</div>
+  <div class="page-heading">
+    <p class="eyebrow">02 / EXPLORE LOCATIONS</p>
+    <h1>Discover Egypt on <em>Google Maps</em></h1>
+    <p>Explore Egyptian historical places through an interactive map.</p>
+  </div>
 
-<div class="map-layout">
+  <div class="map-layout">
 
-<div class="map-sidebar">
+    <div class="map-sidebar">
 
-<h2>Find a Destination</h2>
+      <h2>Find a Destination</h2>
 
-<label for="mapPlace">Select a location</label>
+      <label for="mapPlace">Select a location</label>
+      <select id="mapPlace"></select>
 
-<select id="mapPlace"></select>
+      <div class="map-information">
+        <h3 id="mapPlaceName">Giza Pyramids</h3>
 
-<div class="map-information">
+        <p id="mapPlaceDescription">
+          Explore the famous pyramids of Giza.
+        </p>
 
-<h3 id="mapPlaceName">Giza Pyramids</h3>
+        <button class="gold-btn" id="openGoogleMaps">
+          OPEN IN GOOGLE MAPS ↗
+        </button>
+      </div>
 
-<p id="mapPlaceDescription">
-Explore the famous pyramids of Giza.
-</p>
+      <div class="map-destination-list" id="mapDestinationList"></div>
 
-<button class="gold-btn" id="openGoogleMaps">
-OPEN IN GOOGLE MAPS ↗
-</button>
+    </div>
 
-</div>
+    <div class="map-frame">
+      <iframe
+        id="googleMap"
+        title="Google Maps Egypt"
+        src="https://www.google.com/maps?q=Giza%20Pyramids%20Egypt&output=embed"
+        loading="lazy"
+        allowfullscreen>
+      </iframe>
+    </div>
 
-<div class="map-destination-list" id="mapDestinationList"></div>
-
-</div>
-
-<div class="map-frame">
-
-<iframe
-id="googleMap"
-title="Google Maps Egypt"
-src="https://www.google.com/maps?q=Giza%20Pyramids%20Egypt&output=embed"
-loading="lazy"
-allowfullscreen>
-</iframe>
-
-</div>
-
-</div>
+  </div>
 </section>
-
 
 <!-- 3D MUSEUM -->
-
 <section class="page" id="museum">
 
-<div class="page-heading">
-<p class="eyebrow">03 / DIGITAL HERITAGE</p>
-<h1>Interactive <em>3D Museum</em></h1>
-<p>Rotate, zoom and explore ancient Egyptian monument models.</p>
-</div>
+  <div class="page-heading">
+    <p class="eyebrow">03 / DIGITAL HERITAGE</p>
+    <h1>Interactive <em>3D Museum</em></h1>
+    <p>Rotate, zoom and explore ancient Egyptian monument models.</p>
+  </div>
 
-<div class="model-layout">
+  <div class="model-layout">
 
-<div class="model-sidebar">
+    <div class="model-sidebar">
 
-<h2>Choose a Model</h2>
+      <h2>Choose a Model</h2>
 
-<button class="model-btn active" data-model="pyramid">
-01 · Great Pyramid
-</button>
+      <button class="model-btn active" data-model="pyramid">
+        01 · Great Pyramid
+      </button>
 
-<button class="model-btn" data-model="temple">
-02 · Egyptian Temple
-</button>
+      <button class="model-btn" data-model="temple">
+        02 · Egyptian Temple
+      </button>
 
-<button class="model-btn" data-model="obelisk">
-03 · Ancient Obelisk
-</button>
+      <button class="model-btn" data-model="obelisk">
+        03 · Ancient Obelisk
+      </button>
 
-<div class="model-description">
+      <div class="model-description">
+        <p class="eyebrow">MODEL INFORMATION</p>
+        <h3 id="modelTitle">Great Pyramid</h3>
 
-<p class="eyebrow">MODEL INFORMATION</p>
+        <p id="modelDescription">
+          An interactive model inspired by Egyptian pyramids.
+        </p>
+      </div>
 
-<h3 id="modelTitle">Great Pyramid</h3>
+      <button class="outline-btn" id="resetCamera">
+        ↺ RESET VIEW
+      </button>
 
-<p id="modelDescription">
-An interactive model inspired by Egyptian pyramids.
-</p>
+    </div>
 
-</div>
+    <div class="viewer-wrap">
 
-<button class="outline-btn" id="resetCamera">
-↺ RESET VIEW
-</button>
+      <div class="viewer-label">
+        <span>● INTERACTIVE 3D VIEWER</span>
+        <span>DRAG · ZOOM · ROTATE</span>
+      </div>
 
-</div>
+      <div id="threeViewer"></div>
 
-<div class="viewer-wrap">
+      <div class="viewer-label">
+        <span>NEFERT DIGITAL COLLECTION</span>
+        <span id="modelNumber">MODEL 01</span>
+      </div>
 
-<div class="viewer-label">
-<span>● INTERACTIVE 3D VIEWER</span>
-<span>DRAG · ZOOM · ROTATE</span>
-</div>
+    </div>
 
-<div id="threeViewer"></div>
-
-<div class="viewer-label">
-<span>NEFERT DIGITAL COLLECTION</span>
-<span id="modelNumber">MODEL 01</span>
-</div>
-
-</div>
-
-</div>
+  </div>
 </section>
-
-
-<!-- ARTIFACTS -->
-
-<section class="page" id="artifacts">
-
-<div class="page-heading">
-<p class="eyebrow">04 / ANCIENT TREASURES</p>
-<h1>Egyptian <em>Artifacts</em></h1>
-<p>Discover ancient Egyptian craftsmanship and royal burial traditions.</p>
-</div>
-
-<div class="artifact-grid">
-
-<article class="artifact-card">
-
-<img src="assets/shrine-exploded.webp"
-alt="Layered Egyptian shrine">
-
-<div>
-<p class="eyebrow">ARTIFACT 01</p>
-<h2>The Layered Shrine</h2>
-<p>Explore nested shrine structures and decorated elements.</p>
-<button class="text-btn gallery-open"
-data-image="assets/shrine-exploded.webp">
-VIEW FULL IMAGE ↗
-</button>
-</div>
-
-</article>
-
-<article class="artifact-card">
-
-<img src="assets/coffin-display.webp"
-alt="Ancient Egyptian coffin display">
-
-<div>
-<p class="eyebrow">ARTIFACT 02</p>
-<h2>The Coffin Collection</h2>
-<p>Explore decorated coffins and ancient Egyptian craftsmanship.</p>
-<button class="text-btn gallery-open"
-data-image="assets/coffin-display.webp">
-VIEW FULL IMAGE ↗
-</button>
-</div>
-
-</article>
-
-</div>
-</section>
-
 
 <!-- CURRENCY -->
-
 <section class="page" id="currency">
 
-<div class="page-heading">
-<p class="eyebrow">05 / INTERNATIONAL TRAVEL</p>
-<h1>Currency <em>Converter</em></h1>
-<p>Convert Egyptian Pounds into supported international currencies.</p>
-</div>
+  <div class="page-heading">
+    <p class="eyebrow">04 / INTERNATIONAL TRAVEL</p>
+    <h1>Currency <em>Converter</em></h1>
+    <p>Convert Egyptian Pounds into supported international currencies.</p>
+  </div>
 
-<div class="currency-container">
+  <div class="currency-container">
 
-<div class="currency-card">
+    <div class="currency-card">
 
-<div class="currency-top">
-<span>EGYPTIAN POUND</span>
-<span class="currency-symbol">𓆃</span>
-</div>
+      <div class="currency-top">
+        <span>EGYPTIAN POUND</span>
+        <span class="currency-symbol">𓆃</span>
+      </div>
 
-<label for="amount">Enter Amount</label>
-<input type="number" id="amount" value="100" min="0">
+      <label for="amount">Enter Amount</label>
+      <input type="number" id="amount" value="100" min="0">
 
-<label for="toCurrency">Convert To</label>
-<select id="toCurrency">
-<option value="">Loading currencies...</option>
-</select>
+      <label for="toCurrency">Convert To</label>
+      <select id="toCurrency">
+        <option value="">Loading currencies...</option>
+      </select>
 
-<button class="gold-btn full-btn" id="convertBtn">
-CONVERT CURRENCY ↗
-</button>
+      <button class="gold-btn full-btn" id="convertBtn">
+        CONVERT CURRENCY ↗
+      </button>
 
-<div class="conversion-result">
-<p>CONVERTED AMOUNT</p>
-<h2 id="convertedAmount">--</h2>
-<span id="conversionDetails">Select a currency to begin.</span>
-</div>
+      <div class="conversion-result">
+        <p>CONVERTED AMOUNT</p>
+        <h2 id="convertedAmount">--</h2>
+        <span id="conversionDetails">Select a currency to begin.</span>
+      </div>
 
-<p class="data-note" id="currencyDate">
-Exchange rates are loading...
-</p>
+      <p class="data-note" id="currencyDate">
+        Exchange rates are loading...
+      </p>
 
-</div>
+    </div>
 
-<div class="currency-info">
+    <div class="currency-info">
 
-<p class="eyebrow">TRAVEL SMARTER</p>
+      <p class="eyebrow">TRAVEL SMARTER</p>
 
-<h2>One country.<br><em>Many currencies.</em></h2>
+      <h2>One country.<br><em>Many currencies.</em></h2>
 
-<p>
-Check the equivalent value of Egyptian Pounds
-in international currencies before your journey.
-</p>
+      <p>
+        Check the equivalent value of Egyptian Pounds
+        in international currencies before your journey.
+      </p>
 
-<div class="currency-highlights">
-<div><b>EGP</b><span>Egypt</span></div>
-<div><b>USD</b><span>United States</span></div>
-<div><b>EUR</b><span>Eurozone</span></div>
-<div><b>INR</b><span>India</span></div>
-<div><b>GBP</b><span>United Kingdom</span></div>
-<div><b>JPY</b><span>Japan</span></div>
-</div>
+      <div class="currency-highlights">
+        <div><b>EGP</b><span>Egypt</span></div>
+        <div><b>USD</b><span>United States</span></div>
+        <div><b>EUR</b><span>Eurozone</span></div>
+        <div><b>INR</b><span>India</span></div>
+        <div><b>GBP</b><span>United Kingdom</span></div>
+        <div><b>JPY</b><span>Japan</span></div>
+      </div>
 
-<p class="data-note">
-Reference exchange rates. Actual bank rates may differ.
-</p>
+      <p class="data-note">
+        Reference exchange rates. Actual bank rates may differ.
+      </p>
 
-</div>
+    </div>
 
-</div>
+  </div>
 </section>
-
 
 <!-- WEATHER AND TIME -->
-
 <section class="page" id="weather">
 
-<div class="page-heading">
-<p class="eyebrow">06 / TRAVEL CONDITIONS</p>
-<h1>Weather & <em>Local Time</em></h1>
-<p>Check weather conditions and local time across Egypt.</p>
-</div>
+  <div class="page-heading">
+    <p class="eyebrow">05 / TRAVEL CONDITIONS</p>
+    <h1>Weather & <em>Local Time</em></h1>
+    <p>Check weather conditions and local time across Egypt.</p>
+  </div>
 
-<div class="weather-layout">
+  <div class="weather-layout">
 
-<div class="weather-card">
+    <div class="weather-card">
 
-<h2>Egypt Weather</h2>
+      <h2>Egypt Weather</h2>
 
-<label for="weatherPlace">Select Destination</label>
+      <label for="weatherPlace">Select Destination</label>
+      <select id="weatherPlace"></select>
 
-<select id="weatherPlace"></select>
+      <div class="weather-main">
+        <h1 id="temperature">--°C</h1>
+        <span id="weatherIcon">☀</span>
+      </div>
 
-<div class="weather-main">
-<h1 id="temperature">--°C</h1>
-<span id="weatherIcon">☀</span>
-</div>
+      <p id="weatherDescription">Loading weather...</p>
 
-<p id="weatherDescription">Loading weather...</p>
+      <div class="weather-details">
+        <div><span>HUMIDITY</span><b id="humidity">--</b></div>
+        <div><span>WIND</span><b id="wind">--</b></div>
+        <div><span>FEELS LIKE</span><b id="feelsLike">--</b></div>
+      </div>
 
-<div class="weather-details">
-<div><span>HUMIDITY</span><b id="humidity">--</b></div>
-<div><span>WIND</span><b id="wind">--</b></div>
-<div><span>FEELS LIKE</span><b id="feelsLike">--</b></div>
-</div>
+      <p class="data-note" id="weatherUpdated">
+        Weather provided by Open-Meteo.
+      </p>
 
-<p class="data-note" id="weatherUpdated">
-Weather provided by Open-Meteo.
-</p>
+    </div>
 
-</div>
+    <div class="clock-card">
 
+      <p class="eyebrow">LIVE EGYPT WORLD CLOCK</p>
+      <h2>Explore Egyptian Time</h2>
 
-<div class="clock-card">
+      <label for="cityTimeSelect">SELECT YOUR CITY</label>
+      <select id="cityTimeSelect"></select>
 
-<p class="eyebrow">LIVE EGYPT WORLD CLOCK</p>
+      <div class="selected-city">
+        <p id="selectedCityName">Cairo, Egypt</p>
+        <h1 id="selectedCityTime">--:--:--</h1>
+        <p id="selectedCityDate">Loading date...</p>
+        <span>TIME ZONE · AFRICA/CAIRO</span>
+      </div>
 
-<h2>Explore Egyptian Time</h2>
+      <div class="clock-status">
+        <span class="live-dot"></span>
+        LIVE TIME UPDATING
+      </div>
 
-<label for="cityTimeSelect">SELECT YOUR CITY</label>
+    </div>
 
-<select id="cityTimeSelect"></select>
+  </div>
 
-<div class="selected-city">
+  <div class="egypt-city-section">
 
-<p id="selectedCityName">Cairo, Egypt</p>
+    <p class="eyebrow">DISCOVER EGYPT</p>
+    <h2>Time Across <em>Egypt</em></h2>
 
-<h1 id="selectedCityTime">--:--:--</h1>
+    <p class="city-subtitle">
+      Select any city to view its local time.
+    </p>
 
-<p id="selectedCityDate">Loading date...</p>
+    <div class="city-clock-grid" id="cityClockGrid"></div>
 
-<span>TIME ZONE · AFRICA/CAIRO</span>
-
-</div>
-
-<div class="clock-status">
-<span class="live-dot"></span>
-LIVE TIME UPDATING
-</div>
-
-</div>
-
-</div>
-
-<div class="egypt-city-section">
-
-<p class="eyebrow">DISCOVER EGYPT</p>
-
-<h2>Time Across <em>Egypt</em></h2>
-
-<p class="city-subtitle">
-Select any city to view its local time.
-</p>
-
-<div class="city-clock-grid" id="cityClockGrid"></div>
-
-</div>
-
+  </div>
 </section>
 
-
 <!-- ANCIENT EGYPTIAN TRANSLATOR -->
-
 <section class="page" id="translator">
 
-<div class="page-heading">
+  <div class="page-heading">
 
-<p class="eyebrow">07 / LANGUAGE OF THE PHARAOHS</p>
+    <p class="eyebrow">06 / LANGUAGE OF THE PHARAOHS</p>
 
-<h1>Ancient Egyptian <em>Translator</em></h1>
+    <h1>Ancient Egyptian <em>Translator</em></h1>
 
-<p>
-Explore Ancient Egyptian vocabulary and
-hieroglyphic writing through international languages.
-</p>
+    <p>
+      Explore Ancient Egyptian vocabulary and
+      hieroglyphic writing through international languages.
+    </p>
 
-</div>
+  </div>
 
-<div class="translator-container">
+  <div class="translator-container">
 
-<div class="translator-card">
+    <div class="translator-card">
 
-<p class="eyebrow">NEFERT LANGUAGE EXPERIENCE</p>
+      <p class="eyebrow">NEFERT LANGUAGE EXPERIENCE</p>
 
-<h2>Discover the Language of Egypt</h2>
+      <h2>Discover the Language of Egypt</h2>
 
-<label for="translationMode">SELECT TRANSLATION MODE</label>
+      <label for="translationMode">SELECT TRANSLATION MODE</label>
 
-<select id="translationMode">
+      <select id="translationMode">
+        <option value="ancient">Ancient Egyptian Vocabulary</option>
+        <option value="hieroglyphic">Hieroglyphic Phonetic Converter</option>
+      </select>
 
-<option value="ancient">
-Ancient Egyptian Vocabulary
-</option>
+      <div class="translator-languages">
 
-<option value="hieroglyphic">
-Hieroglyphic Phonetic Converter
-</option>
+        <div>
+          <label for="sourceLanguage">SOURCE LANGUAGE</label>
 
-</select>
+          <select id="sourceLanguage">
+            <option value="en">English</option>
+            <option value="ta">Tamil</option>
+            <option value="hi">Hindi</option>
+            <option value="ar">Arabic</option>
+            <option value="fr">French</option>
+            <option value="es">Spanish</option>
+            <option value="de">German</option>
+            <option value="it">Italian</option>
+            <option value="pt">Portuguese</option>
+            <option value="ru">Russian</option>
+            <option value="zh-CN">Chinese</option>
+            <option value="ja">Japanese</option>
+            <option value="ko">Korean</option>
+            <option value="nl">Dutch</option>
+            <option value="tr">Turkish</option>
+            <option value="el">Greek</option>
+            <option value="he">Hebrew</option>
+            <option value="id">Indonesian</option>
+            <option value="ms">Malay</option>
+            <option value="th">Thai</option>
+            <option value="vi">Vietnamese</option>
+            <option value="bn">Bengali</option>
+            <option value="ur">Urdu</option>
+            <option value="pl">Polish</option>
+            <option value="sv">Swedish</option>
+            <option value="uk">Ukrainian</option>
+            <option value="fa">Persian</option>
+            <option value="ro">Romanian</option>
+            <option value="sw">Swahili</option>
+          </select>
+        </div>
 
-<div class="translator-languages">
+        <div class="translate-arrow">𓋹</div>
 
-<div>
+        <div>
+          <label>DESTINATION LANGUAGE</label>
+          <div class="language-display">
+            𓂀 Ancient Egyptian
+          </div>
+        </div>
 
-<label for="sourceLanguage">SOURCE LANGUAGE</label>
+      </div>
 
-<select id="sourceLanguage">
+      <div class="translation-boxes">
 
-<option value="en">English</option>
-<option value="ta">Tamil</option>
-<option value="hi">Hindi</option>
-<option value="ar">Arabic</option>
-<option value="fr">French</option>
-<option value="es">Spanish</option>
-<option value="de">German</option>
-<option value="it">Italian</option>
-<option value="pt">Portuguese</option>
-<option value="ru">Russian</option>
-<option value="zh-CN">Chinese</option>
-<option value="ja">Japanese</option>
-<option value="ko">Korean</option>
-<option value="nl">Dutch</option>
-<option value="tr">Turkish</option>
-<option value="el">Greek</option>
-<option value="he">Hebrew</option>
-<option value="id">Indonesian</option>
-<option value="ms">Malay</option>
-<option value="th">Thai</option>
-<option value="vi">Vietnamese</option>
-<option value="bn">Bengali</option>
-<option value="ur">Urdu</option>
-<option value="pl">Polish</option>
-<option value="sv">Swedish</option>
-<option value="uk">Ukrainian</option>
-<option value="fa">Persian</option>
-<option value="ro">Romanian</option>
-<option value="sw">Swahili</option>
+        <div class="translation-box">
 
-</select>
+          <label for="ancientInput">ENTER YOUR TEXT</label>
 
-</div>
+          <textarea
+            id="ancientInput"
+            maxlength="500"
+            placeholder="Enter text in your selected language..."
+          ></textarea>
 
-<div class="translate-arrow">𓋹</div>
+          <span class="character-count" id="ancientCharacterCount">
+            0 / 500
+          </span>
 
-<div>
+        </div>
 
-<label>DESTINATION LANGUAGE</label>
+        <div class="translation-box">
 
-<div class="language-display">
-𓂀 Ancient Egyptian
-</div>
+          <label id="ancientOutputLabel">
+            ANCIENT EGYPTIAN RESULT
+          </label>
 
-</div>
+          <div
+            class="translated-output"
+            id="ancientOutput"
+            aria-live="polite"
+          >
+            Your result will appear here...
+          </div>
 
-</div>
+          <span class="character-count">
+            PHARAONIC LANGUAGE EXPERIENCE
+          </span>
 
-<div class="translation-boxes">
+        </div>
 
-<div class="translation-box">
+      </div>
 
-<label for="ancientInput">ENTER YOUR TEXT</label>
+      <div class="translation-actions">
 
-<textarea
-id="ancientInput"
-maxlength="500"
-placeholder="Enter text in your selected language..."
-></textarea>
+        <button class="gold-btn" id="ancientTranslateButton">
+          TRANSLATE TEXT ↗
+        </button>
 
-<span class="character-count" id="ancientCharacterCount">
-0 / 500
-</span>
+        <button class="outline-btn" id="ancientCopyButton">
+          COPY RESULT
+        </button>
 
-</div>
+        <button class="outline-btn" id="ancientClearButton">
+          CLEAR
+        </button>
 
-<div class="translation-box">
+      </div>
 
-<label id="ancientOutputLabel">
-ANCIENT EGYPTIAN RESULT
-</label>
+      <p
+        class="translation-status"
+        id="ancientTranslationStatus"
+        aria-live="polite"
+      >
+        Select a language and enter your text.
+      </p>
 
-<div
-class="translated-output"
-id="ancientOutput"
-aria-live="polite"
->
-Your result will appear here...
-</div>
+      <p class="data-note">
+        Vocabulary mode uses limited documented words.
+        Phonetic mode is an approximation, not a genuine translation.
+      </p>
 
-<span class="character-count">
-PHARAONIC LANGUAGE EXPERIENCE
-</span>
+    </div>
 
-</div>
+    <div class="translator-information">
 
-</div>
+      <p class="eyebrow">THE LANGUAGE OF THE PHARAOHS</p>
 
-<div class="translation-actions">
+      <h2>Discover the secrets of <em>Hieroglyphs.</em></h2>
 
-<button class="gold-btn" id="ancientTranslateButton">
-TRANSLATE TEXT ↗
-</button>
+      <p>
+        Ancient Egyptians used hieroglyphic writing on
+        temples, monuments, royal tombs and important objects.
+      </p>
 
-<button class="outline-btn" id="ancientCopyButton">
-COPY RESULT
-</button>
+      <div class="hieroglyph-display">
+        <span>𓂀</span>
+        <span>𓋹</span>
+        <span>𓊹</span>
+        <span>𓇳</span>
+        <span>𓉐</span>
+      </div>
 
-<button class="outline-btn" id="ancientClearButton">
-CLEAR
-</button>
+      <h3>Explore Ancient Egyptian Words</h3>
 
-</div>
+      <div class="ancient-word-list">
 
-<p class="translation-status"
-id="ancientTranslationStatus"
-aria-live="polite">
-Select a language and enter your text.
-</p>
+        <div>
+          <span>𓋹</span>
+          <b>Ankh</b>
+          <small>Life</small>
+        </div>
 
-<p class="data-note">
-Vocabulary mode uses limited documented words.
-Phonetic mode is an approximation, not a genuine translation.
-</p>
+        <div>
+          <span>𓉐</span>
+          <b>Per</b>
+          <small>House</small>
+        </div>
 
-</div>
+        <div>
+          <span>𓄤</span>
+          <b>Nefer</b>
+          <small>Good / Beautiful</small>
+        </div>
 
+        <div>
+          <span>𓇓</span>
+          <b>Nesut</b>
+          <small>King</small>
+        </div>
 
-<div class="translator-information">
+        <div>
+          <span>𓊹</span>
+          <b>Netjer</b>
+          <small>God / Deity</small>
+        </div>
 
-<p class="eyebrow">THE LANGUAGE OF THE PHARAOHS</p>
+      </div>
 
-<h2>Discover the secrets of <em>Hieroglyphs.</em></h2>
+    </div>
 
-<p>
-Ancient Egyptians used hieroglyphic writing on
-temples, monuments, royal tombs and important objects.
-</p>
-
-<div class="hieroglyph-display">
-<span>𓂀</span>
-<span>𓋹</span>
-<span>𓊹</span>
-<span>𓇳</span>
-<span>𓉐</span>
-</div>
-
-<h3>Explore Ancient Egyptian Words</h3>
-
-<div class="ancient-word-list">
-
-<div>
-<span>𓋹</span>
-<b>Ankh</b>
-<small>Life</small>
-</div>
-
-<div>
-<span>𓉐</span>
-<b>Per</b>
-<small>House</small>
-</div>
-
-<div>
-<span>𓄤</span>
-<b>Nefer</b>
-<small>Good / Beautiful</small>
-</div>
-
-<div>
-<span>𓇓</span>
-<b>Nesut</b>
-<small>King</small>
-</div>
-
-<div>
-<span>𓊹</span>
-<b>Netjer</b>
-<small>God / Deity</small>
-</div>
-
-</div>
-
-</div>
-
-</div>
-
+  </div>
 </section>
 
 </main>
 
-
-<!-- LIGHTBOX -->
-
-<div class="lightbox" id="lightbox">
-
-<button id="closeLightbox">×</button>
-
-<img id="lightboxImage" alt="Egyptian artifact enlarged">
-
-</div>
-
-
-<!-- FOOTER -->
-
 <footer>
 
-<a href="#" class="brand" data-page="home">
-<span class="brand-mark">𓂀</span>
-<span>NEFERT<small>ANCIENT EGYPT EXPLORER</small></span>
-</a>
+  <a href="#" class="brand" data-page="home">
+    <span class="brand-mark">𓂀</span>
+    <span>NEFERT<small>ANCIENT EGYPT EXPLORER</small></span>
+  </a>
 
-<p>EXPLORE · DISCOVER · EXPERIENCE HISTORY</p>
+  <p>EXPLORE · DISCOVER · EXPERIENCE HISTORY</p>
 
-<button data-page="home">BACK TO HOME ↑</button>
+  <button data-page="home">BACK TO HOME ↑</button>
 
 </footer>
 
